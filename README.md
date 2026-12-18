@@ -52,6 +52,7 @@ Web frontends and terminals that trade on Hyperliquid, most of them through buil
 - [Dreamcash](https://dreamcash.xyz) - Self-custodial Hyperliquid app for perps, spot and HIP-3 markets.
 - [Hyperdash](https://hyperdash.com) - Trading platform and analytics for Hyperliquid markets and traders.
 - [Insilico Terminal](https://insilicoterminal.com) - Order and execution management terminal that connects to Hyperliquid.
+- [Kurai](https://kurai.trade) - Browser trading terminal for Hyperliquid perps with a P&L journal for any address.
 - [Lit](https://www.lit.trade) - Hyperliquid trading terminal with on-chart orders and multi-chart layouts.
 - [pvp.trade](https://pvp.trade) - Telegram bot for trading Hyperliquid perps inside group chats.
 - [trade.xyz](https://app.trade.xyz) - Trading interface for HIP-3 markets such as stocks and commodities.
